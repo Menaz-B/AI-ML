@@ -1,0 +1,1 @@
+print("Day 2: Learning Git and GitHub basics : First Commit")
