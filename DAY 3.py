@@ -7,6 +7,7 @@ b = "20"
 print("Task 1 (as text):", a + b)
 print("Task 1 (as integers):", int(a) + int(b))
 
+
 # --- Practice Task 2 ---
 # Convert "3.5" to a float and double it.
 num_str = "3.5"
@@ -30,3 +31,4 @@ correct_total = float(csv_amounts[0]) + float(csv_amounts[1]) + float(csv_amount
 
 print("Wrong CSV total (text):", wrong_total)     # Output: 150.50200.0049.50
 print("Correct CSV total (float):", correct_total) # Output: 400.0
+
